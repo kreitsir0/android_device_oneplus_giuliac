@@ -78,3 +78,6 @@ $(call inherit-product, device/oneplus/sm8650-common/common.mk)
 
 # Inherit from the proprietary files makefile.
 $(call inherit-product, vendor/oneplus/giuliac/giuliac-vendor.mk)
+
+# Inherit from the proprietary IR makefile.
+$(call inherit-product-if-exists, vendor/oneplus/ir/ir.mk)
