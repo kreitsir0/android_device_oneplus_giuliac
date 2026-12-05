@@ -1,2 +1,5 @@
 # Radio
 ro.vendor.oplus.regionmark=CN
+
+# Widevine
+vendor.wv.oemcrypto.debug.enable_prov40=true

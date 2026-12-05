@@ -1762,6 +1762,9 @@ vendor/firmware/vpu30_2v_unsigned.mbn
 vendor/firmware/vpu33_4v.mbn
 vendor/firmware/vpu33_4v_unsigned.mbn
 
+# Widevine
+odm/lib64/liboemcrypto.so
+
 # WiFi
 odm/etc/wifi/kiwi/bdwlan.b0c
 odm/etc/wifi/kiwi/bdwlan.elf
